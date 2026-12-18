@@ -335,5 +335,5 @@ All tests below were executed by running the programs with the listed inputs. Re
 
 - **Name:** Aqsa Almas
 - **GitHub Username:** `<AqsaAlmas>`
-- **GitHub Repository URL:** `https://github.com/<your-github-username>/python-cli-task-manager`
+- **GitHub Repository URL:** `https://github.com/AqsaAlmas/Project-Studio-CLI-Task-Manager`
 - **Email Address:** `<aqsaalmas24@gmail.com>`
