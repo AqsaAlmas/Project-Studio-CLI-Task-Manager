@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="1940" viewBox="0 0 520 1940" xmlns:c2pa="http://c2pa.org/manifest">
+<rect width="520" height="1940" rx="8" fill="#1e1e2e"/>
+<rect width="520" height="30" rx="8" fill="#313244"/>
+<circle cx="18" cy="15" r="5" fill="#f38ba8"/><circle cx="36" cy="15" r="5" fill="#f9e2af"/><circle cx="54" cy="15" r="5" fill="#a6e3a1"/>
+<text x="260" y="20" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#cdd6f4">T14 - count (task_manager.py)</text>
+<g font-family="Consolas, Menlo, 'DejaVu Sans Mono', monospace" font-size="14" fill="#cdd6f4">
+<text x="16" y="44" xml:space="preserve">===== CLI TASK MANAGER =====</text>
+<text x="16" y="64" xml:space="preserve">1. Add a new task</text>
+<text x="16" y="84" xml:space="preserve">2. Display all tasks</text>
+<text x="16" y="104" xml:space="preserve">3. Search for a task</text>
+<text x="16" y="124" xml:space="preserve">4. Update task status</text>
+<text x="16" y="144" xml:space="preserve">5. Delete a task</text>
+<text x="16" y="164" xml:space="preserve">6. Display tasks by category</text>
+<text x="16" y="184" xml:space="preserve">7. Count tasks</text>
+<text x="16" y="204" xml:space="preserve">8. Exit</text>
+<text x="16" y="224" xml:space="preserve">Enter your choice (1-8): 1</text>
+<text x="16" y="244" xml:space="preserve"></text>
+<text x="16" y="264" xml:space="preserve">--- Add New Task ---</text>
+<text x="16" y="284" xml:space="preserve">Enter task title: Study Python</text>
+<text x="16" y="304" xml:space="preserve">Enter task description: Read chapter 5</text>
+<text x="16" y="324" xml:space="preserve"></text>
+<text x="16" y="344" xml:space="preserve">Select a category:</text>
+<text x="16" y="364" xml:space="preserve">  1. Study</text>
+<text x="16" y="384" xml:space="preserve">  2. Work</text>
+<text x="16" y="404" xml:space="preserve">  3. Personal</text>
+<text x="16" y="424" xml:space="preserve">  4. Health</text>
+<text x="16" y="444" xml:space="preserve">Enter your choice (1-4): 1</text>
+<text x="16" y="464" xml:space="preserve">Task added successfully with ID 1.</text>
+<text x="16" y="484" xml:space="preserve"></text>
+<text x="16" y="504" xml:space="preserve">===== CLI TASK MANAGER =====</text>
+<text x="16" y="524" xml:space="preserve">1. Add a new task</text>
+<text x="16" y="544" xml:space="preserve">2. Display all tasks</text>
+<text x="16" y="564" xml:space="preserve">3. Search for a task</text>
+<text x="16" y="584" xml:space="preserve">4. Update task status</text>
+<text x="16" y="604" xml:space="preserve">5. Delete a task</text>
+<text x="16" y="624" xml:space="preserve">6. Display tasks by category</text>
+<text x="16" y="644" xml:space="preserve">7. Count tasks</text>
+<text x="16" y="664" xml:space="preserve">8. Exit</text>
+<text x="16" y="684" xml:space="preserve">Enter your choice (1-8): 1</text>
+<text x="16" y="704" xml:space="preserve"></text>
+<text x="16" y="724" xml:space="preserve">--- Add New Task ---</text>
+<text x="16" y="744" xml:space="preserve">Enter task title: B</text>
+<text x="16" y="764" xml:space="preserve">Enter task description: D</text>
+<text x="16" y="784" xml:space="preserve"></text>
+<text x="16" y="804" xml:space="preserve">Select a category:</text>
+<text x="16" y="824" xml:space="preserve">  1. Study</text>
+<text x="16" y="844" xml:space="preserve">  2. Work</text>
+<text x="16" y="864" xml:space="preserve">  3. Personal</text>
+<text x="16" y="884" xml:space="preserve">  4. Health</text>
+<text x="16" y="904" xml:space="preserve">Enter your choice (1-4): 2</text>
+<text x="16" y="924" xml:space="preserve">Task added successfully with ID 2.</text>
+<text x="16" y="944" xml:space="preserve"></text>
+<text x="16" y="964" xml:space="preserve">===== CLI TASK MANAGER =====</text>
+<text x="16" y="984" xml:space="preserve">1. Add a new task</text>
+<text x="16" y="1004" xml:space="preserve">2. Display all tasks</text>
+<text x="16" y="1024" xml:space="preserve">3. Search for a task</text>
+<text x="16" y="1044" xml:space="preserve">4. Update task status</text>
+<text x="16" y="1064" xml:space="preserve">5. Delete a task</text>
+<text x="16" y="1084" xml:space="preserve">6. Display tasks by category</text>
+<text x="16" y="1104" xml:space="preserve">7. Count tasks</text>
+<text x="16" y="1124" xml:space="preserve">8. Exit</text>
+<text x="16" y="1144" xml:space="preserve">Enter your choice (1-8): 4</text>
+<text x="16" y="1164" xml:space="preserve"></text>
+<text x="16" y="1184" xml:space="preserve">--- Update Task Status ---</text>
+<text x="16" y="1204" xml:space="preserve">Enter task ID: 1</text>
+<text x="16" y="1224" xml:space="preserve">Current status of 'Study Python': Pending</text>
+<text x="16" y="1244" xml:space="preserve"></text>
+<text x="16" y="1264" xml:space="preserve">Select new status:</text>
+<text x="16" y="1284" xml:space="preserve">  1. Pending</text>
+<text x="16" y="1304" xml:space="preserve">  2. Completed</text>
+<text x="16" y="1324" xml:space="preserve">Enter your choice (1-2): 2</text>
+<text x="16" y="1344" xml:space="preserve">Task 1 status updated to Completed.</text>
+<text x="16" y="1364" xml:space="preserve"></text>
+<text x="16" y="1384" xml:space="preserve">===== CLI TASK MANAGER =====</text>
+<text x="16" y="1404" xml:space="preserve">1. Add a new task</text>
+<text x="16" y="1424" xml:space="preserve">2. Display all tasks</text>
+<text x="16" y="1444" xml:space="preserve">3. Search for a task</text>
+<text x="16" y="1464" xml:space="preserve">4. Update task status</text>
+<text x="16" y="1484" xml:space="preserve">5. Delete a task</text>
+<text x="16" y="1504" xml:space="preserve">6. Display tasks by category</text>
+<text x="16" y="1524" xml:space="preserve">7. Count tasks</text>
+<text x="16" y="1544" xml:space="preserve">8. Exit</text>
+<text x="16" y="1564" xml:space="preserve">Enter your choice (1-8): 7</text>
+<text x="16" y="1584" xml:space="preserve"></text>
+<text x="16" y="1604" xml:space="preserve">--- Task Count ---</text>
+<text x="16" y="1624" xml:space="preserve">Total tasks     : 2</text>
+<text x="16" y="1644" xml:space="preserve">Pending tasks   : 1</text>
+<text x="16" y="1664" xml:space="preserve">Completed tasks : 1</text>
+<text x="16" y="1684" xml:space="preserve"></text>
+<text x="16" y="1704" xml:space="preserve">===== CLI TASK MANAGER =====</text>
+<text x="16" y="1724" xml:space="preserve">1. Add a new task</text>
+<text x="16" y="1744" xml:space="preserve">2. Display all tasks</text>
+<text x="16" y="1764" xml:space="preserve">3. Search for a task</text>
+<text x="16" y="1784" xml:space="preserve">4. Update task status</text>
+<text x="16" y="1804" xml:space="preserve">5. Delete a task</text>
+<text x="16" y="1824" xml:space="preserve">6. Display tasks by category</text>
+<text x="16" y="1844" xml:space="preserve">7. Count tasks</text>
+<text x="16" y="1864" xml:space="preserve">8. Exit</text>
+<text x="16" y="1884" xml:space="preserve">Enter your choice (1-8): 8</text>
+<text x="16" y="1904" xml:space="preserve">Thank you for using CLI Task Manager. Goodbye!</text>
+</g><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo0YjBlYzNmNi02MjI3LTQzN2MtYWU3NS1kZmU1ZjRlOWE2OTMAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCCSeQe+Llzdp37VCKXfBDMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDo4YTE5NjE0Yy1jZjcxLTRiNDEtOWZiYi1jNGVhNjFjNTM4MTFscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9BOKFkQfBI5wZzABy1+8EgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggc4uF4uBKZ3MLFUYznsJVyn7Yt8S0Y5p3OI4p8u1R2j2kZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaHgzjMKnICDJibeYtYTySqwAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIHf7F9YloozEE/DEfVxYWZU9JQNx6YRn1F9qlqw/zBx9ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GRurZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjRiMGVjM2Y2LTYyMjctNDM3Yy1hZTc1LWRmZTVmNGU5YTY5My9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjI1NzQ1ZjhmLWY4ODEtNGJkZC04NWRmLWFhMjc4ODVlNTI4Y3JjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBzi4Xi4EpncwsVRjOewlXKfti3xLRjmnc4jiny7VHaPaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg2pQ0cm6pgr1g0DRLL9qJAajKQoQLpjP7uTzBgXuGiYuiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggTCVSvtlK+8GS8rXB23B+kRYMaK7iVBfpzzodo+oazQJ0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQDfInQgDohdp7wuiIhm6PSwSklSHJXZOSP0ItJflrOycbOQ8leqtfegQXAoCOG8cJlibYEUpreewKqifdeAHufw=</c2pa:manifest></metadata></svg>
